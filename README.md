@@ -32,3 +32,6 @@ See `docs/09_Setup_and_Deployment.md`.
 
 ## Security note
 Never commit `wp-config.php`, passwords, keys or database dumps containing real data.
+
+## Source control and submission
+Keep the WordPress source files, child theme, custom plugin, documentation and export instructions in version control. SQL exports and WordPress uploads are excluded unless an approved, anonymised submission copy is explicitly required.
