@@ -4,7 +4,7 @@ Fill each row only when you have really done the step. Attach dated screenshots 
 
 | # | Control | How it is done | Built into the plugin | Done on live site | Date | Evidence |
 |---|---|---|---|---|---|---|
-| 1 | SSL and forced HTTPS | Install the certificate in cPanel, set WordPress and Site URLs to `https://`, add the redirect in `.htaccess` (guide section 9.6) | No | [x] Yes | 18/11/2026 | Fig 10 (SSL Padlock & HTTPS) |
+| 1 | SSL and forced HTTPS | Install the certificate in cPanel, set WordPress and Site URLs to `https://`, add the redirect in `.htaccess` (guide section 9.6) | No | [x] Public HTTPS works; ownership/cPanel certificate evidence not captured | 28/11/2026 | Public site check; attach certificate details if required |
 | 2 | No default admin username | Verify the actual login name and remove any unused default account | Warns if `admin` exists | [ ] Pending verification | Not verified | Verify in Users; do not infer username from display name |
 | 3 | Strong password and 2FA | Long unique password; enable two-factor in the security plugin | No | [ ] Pending verification | Not verified | Attach redacted 2FA evidence |
 | 4 | Login attempt limit | 5 failures lock the visitor for 15 minutes | Yes (`security.php`; live plugin active) | [x] Code present; live behavior not separately exercised | 28/11/2026 | `apex-farm-manager/includes/security.php` |

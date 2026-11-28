@@ -15,6 +15,8 @@
 - Current PageSpeed results (November 28, 2026): mobile 74 Performance / 90 Accessibility / 100 Best Practices / 92 SEO; desktop 91 / 90 / 100 / 92. LCP was 7.2 s mobile and 1.7 s desktop. Reports: [before fix](https://pagespeed.web.dev/analysis/https-apex-skurgetech-org/yx9p4t8msq3q73lt2lj1gn) and [after fix](https://pagespeed.web.dev/analysis/https-apex-skurgetech-org/qn8yvxoiyeamx3cbr1pv75).
 - The mobile PageSpeed report flags image delivery (estimated 675 KiB savings), cache lifetimes (5,908 KiB), render-blocking requests (990 ms), and total page payload of 7,362 KiB. Accessibility findings include contrast, unnamed links, small touch targets, and missing captions for video. This report is not a controlled before/after cache optimisation test.
 - The live Wordfence firewall showed Learning Mode through November 30, 2026. Scan history showed an Elementor update classified Critical and a WP Statistics update classified Medium. A scan rerun on Nov 28 failed because a scan stage could not start, likely due to outbound/self-connection trouble.
+- The live catalogue was rechecked on November 28, 2026: day-old Sasoo UGX 3,200, fully vaccinated one-month Sasoo UGX 11,000, two-month Sasoo UGX 22,000, mature Sasoo UGX 35,000–50,000, and fresh milk UGX 1,000–2,000 per litre. The owner confirmed UGX 11,000 for the one-month birds after the message initially said 1,100.
+- The live poultry gallery and footer had legacy “Croiler(s)” wording. A small WordPress plugin, `apex-sasoo-wording`, was uploaded and activated through the authenticated dashboard because the Theme File Editor was unavailable. The live Poultry and Services pages were checked afterward: the corrected Sasoo labels are present, and the milk and poultry prices remain visible. Plugin source and its installable ZIP are included in the submission archive.
 
 ## Corrections applied
 - Replaced the placeholder child-theme URI with the live domain.
@@ -23,6 +25,7 @@
 - Corrected the live WordPress search-engine visibility setting so public content is indexable.
 - Replaced unsupported “completed” backup, restore, cache, speed, Search Console, and GitHub claims with honest verification statuses until real evidence is supplied.
 - Marked missing evidence portfolio and signed approval items as incomplete rather than falsely marking them complete.
+- Corrected the live Sasoo labels using the dashboard-installed compatibility plugin; plugin source and installable package are included in the submission ZIP.
 - Removed database exports and credential-bearing documents from the active public history; prior repositories were kept private as archives, and a clean public repository was published.
 
 ## Remaining client/owner evidence

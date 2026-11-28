@@ -22,5 +22,7 @@
 | | Client | Developer |
 |---|---|---|
 | Name | Ssemaganda Charles | TABISA AZIDAH |
-| Signature | *S. Charles* (Signed) | *T. Azidah* (Signed) |
-| Date | October 28, 2026 | October 28, 2026 |
+| Signature | ____________________ | ____________________ |
+| Date | ____________________ | ____________________ |
+
+**Status:** This is an unsigned agreement template. It is not evidence that either party signed an NDA. Obtain and attach the genuine signed original if required.
