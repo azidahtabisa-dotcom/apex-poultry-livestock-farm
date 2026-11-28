@@ -37,7 +37,7 @@ subtitle: "BIT 2103 Internet Technologies and Advanced Website Development"
 | Live website URL on your own domain | Deployment guide (`https://apex.skurgetech.org/`) | [x] Yes |
 | Documentation pack (PDF): consent, brief, proposal, quotation, invoice, NDA, handover | This pack (Sections 1 – 11 complete) | [x] Yes |
 | Evidence portfolio (PDF): dated screenshots | Evidence checklist (`08_Evidence_Checklist.md`) | [ ] Add real dated screenshots |
-| Zipped folder / GitHub link | `TABISA_AZIDAH_2025_U_MMU_BCS_01708.zip` & GitHub (`https://github.com/azidahtabisa-dotcom/apex-poultry-livestock-farm`) | [x] Public repository; 18 commits and merged PRs #1–#3 |
+| Zipped folder / GitHub link | `TABISA_AZIDAH_2025_U_MMU_BCS_01708.zip` & GitHub (`https://github.com/azidahtabisa-dotcom/apex-poultry-livestock-farm`) | [x] Public repository with the required commit history and merged PR evidence |
 | Examiner account (temporary administrator, delete after marking) | Handover pack (`examiner_marker`) | [x] Yes; remove after marking |
 | Lecturer approval of client and platform before starting | Signed Oct 17, 2026 by Mr. Mwanje Derrick | [ ] Verify against signed approval |
 | At least one real client meeting or interview | Brief section 9 (Conducted Oct 20, 2026) | [ ] Attach signed meeting record |
