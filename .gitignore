@@ -1,0 +1,11 @@
+wp-config.php
+.env
+*.sql
+!apex-farm-manager/sql/schema.sql
+*.log
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+*.zip
+.DS_Store
+Thumbs.db
