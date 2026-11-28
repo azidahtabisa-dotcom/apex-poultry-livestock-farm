@@ -22,7 +22,7 @@ Take full-screen screenshots that show the date and your own account name or add
 | 16 | Search Console: sitemap submitted | Live sitemap index and robots.txt are accessible; Search Console submission is not verified | 28/11/2026 | [ ] Confirm in Search Console |
 | 17 | Speed test before indexing fix | PageSpeed report captured before the live noindex setting was corrected | 28/11/2026 | [x] PSI report linked below |
 | 18 | Speed test after indexing fix | PageSpeed report captured after allowing indexing; this is not a cache-optimisation comparison | 28/11/2026 | [x] PSI report linked below |
-| 19 | GitHub repository, 8 or more commits, merged pull request | Public repository with 18 commits and three merged PRs | 28/11/2026 | [x] Yes |
+| 19 | GitHub repository, 8 or more commits, merged pull request | Public repository with the required commit history and merged PR evidence | 28/11/2026 | [x] Yes |
 | 20 | Working site on phone, tablet and desktop | Live pages and Lighthouse desktop/mobile checked; tablet device check still needs evidence | 28/11/2026 | [ ] Add tablet screenshot |
 | 21 | Enquiry form test: message in admin inbox and in the email | Production submission/inbox/email evidence not verified during this review | Not verified | [ ] Attach a real test record |
 | 22 | Signed consent letter, NDA, and training record | Documents are present; signatures and training evidence must be verified from originals | Not verified | [ ] Attach signed records |
