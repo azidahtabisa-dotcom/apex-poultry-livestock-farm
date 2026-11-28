@@ -66,4 +66,4 @@ Test the home page with PageSpeed Insights or GTmetrix **before** installing the
 Forms, links, images, admin login, phone/tablet/desktop layouts, HTTPS padlock, backups running, examiner account created (delete it after marking), no demo content left, and `Settings > Reading` visible to search engines.
 
 ## 9.11 Submission zip
-Export the final database (phpMyAdmin > Export) into the `database` folder of `Apex_Farm_Full_Project`, then zip the folder and name it `TABISA AZIDAH_2025/U/MMU/BCS/01708.zip`.
+Do not put a raw live database export in a public repository or submission archive: it can contain enquiry details, password hashes, and private settings. If the examiner requires a database, create a separate anonymised export, inspect it for personal data and secrets, and include only that reviewed copy. Keep the raw backup private. Name the submission archive `TABISA_AZIDAH_2025_U_MMU_BCS_01708.zip`.
