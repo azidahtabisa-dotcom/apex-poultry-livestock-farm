@@ -23,7 +23,7 @@
 - Corrected the live WordPress search-engine visibility setting so public content is indexable.
 - Replaced unsupported “completed” backup, restore, cache, speed, Search Console, and GitHub claims with honest verification statuses until real evidence is supplied.
 - Marked missing evidence portfolio and signed approval items as incomplete rather than falsely marking them complete.
-- Removed database exports and credential-bearing documentation from the GitHub history and restricted the prior repository while preparing a clean public repository.
+- Removed database exports and credential-bearing documents from the active public history; prior repositories were kept private as archives, and a clean public repository was published.
 
 ## Remaining client/owner evidence
 1. Resolve Wordfence scan connectivity, then after Learning Mode ends complete WAF setup, run a successful scan, and attach evidence.
