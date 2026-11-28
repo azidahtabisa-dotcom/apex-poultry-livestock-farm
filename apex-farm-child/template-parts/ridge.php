@@ -1,0 +1,1 @@
+<svg class="ridge" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0,110 L0,70 L110,46 L200,66 L320,22 L420,58 L550,30 L650,68 L780,16 L890,54 L1000,34 L1120,70 L1240,40 L1350,64 L1440,44 L1440,110 Z"/></svg>
