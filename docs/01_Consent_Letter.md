@@ -20,6 +20,8 @@ I will not publish prices, products, personal data or confidential information t
 | | Client | Student |
 |---|---|---|
 | Name | Ssemaganda Charles | TABISA AZIDAH |
-| Signature | *S. Charles* (Signed) | *T. Azidah* (Signed) |
-| Date | October 14, 2026 | October 14, 2026 |
+| Signature | ____________________ | ____________________ |
+| Date | ____________________ | ____________________ |
 | Telephone | 0753016676 | 0753016676 / 0760208945 |
+
+**Status:** This is a consent form template. The signed original was not available for verification in this submission review; attach the genuine signed copy if consent has been given.

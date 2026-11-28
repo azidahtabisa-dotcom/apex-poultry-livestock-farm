@@ -54,7 +54,7 @@ All necessary assets and pricing updates were supplied and confirmed by the clie
 - High-resolution photographs and farm video taken on the farm covering poultry units, sheds, paddocks, feeding pens, and silage storage.
 - Verified physical GPS location near Hima Cement along Kasese-Fort Portal Road.
 - Verified contact channels (phone numbers: 0753016676 / 0760208945; email: `ssemaganda256@gmail.com`).
-- Formal client consent signed on October 14, 2026.
+- Consent form is provided in Section 1. The signed original was not available for verification in this submission review; do not treat this template as proof of signed consent.
 
 ## 11. Platform justification
 WordPress suits a small business whose staff are not developers: the dashboard handles pages, posts and media; a large community keeps it maintained; and the child theme plus custom plugin still show real PHP, MySQL, CSS and JavaScript work. A framework such as Laravel would give more control but would make routine edits harder for the owner.
