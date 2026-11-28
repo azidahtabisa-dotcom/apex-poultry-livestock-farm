@@ -7,5 +7,7 @@ wp-content/uploads/
 wp-content/cache/
 wp-content/upgrade/
 *.zip
+*.docx
+database/*.sql
 .DS_Store
 Thumbs.db
