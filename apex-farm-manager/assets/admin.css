@@ -1,0 +1,4 @@
+.apex-wrap .apex-stats{display:flex;gap:16px;flex-wrap:wrap;margin:16px 0}
+.apex-wrap .apex-stats div{background:#fff;border-left:5px solid #5aa332;padding:14px 22px;min-width:150px;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.apex-wrap .apex-stats b{display:block;font-size:30px;color:#10301f}
+.apex-box{background:#fff;padding:18px 22px;max-width:760px;border:1px solid #dcdcde}
