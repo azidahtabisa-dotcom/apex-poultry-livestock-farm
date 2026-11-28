@@ -5,11 +5,11 @@ BIT 2103 practical project. Client: Apex Poultry and Livestock Farm, Hima, Kases
 ## What is in this repository
 | File / Folder | Contents |
 |---|---|
-| `Apex_Farm_Documentation_Pack.docx` | Complete client engagement, brief, proposal, quotation, invoice, NDA, handover manual, security report, and evidence portfolio |
+| `docs/` | Client engagement pack, handover, security review, evidence checklist, deployment and viva guidance in Markdown |
 | `apex-farm-child/` | Child theme: branding, templates, CSS, JS, optimised farm photos, starter pages and launch article |
 | `apex-farm-manager/` | Custom plugin: MySQL tables, CRUD admin screens, catalogue, enquiry form, security, SEO |
 | `docs/` | Complete project documentation pack (Word & Markdown formats), viva preparation, and deployment guides |
-| `database/` | Exported database ready for migration (`Apex2026.sql` and `Apex2026_database_ready_for_migration.sql`) |
+| `database/` | Safe schema and instructions; private database exports are intentionally excluded |
 
 ## Features
 Nine pages, responsive design, product and service catalogue with search and category filter, enquiry form saved to the database and emailed, admin inbox, blog, SEO (meta, Open Graph, schema, sitemap, robots), login limiting, file editing disabled, security headers.
@@ -34,4 +34,6 @@ See `docs/09_Setup_and_Deployment.md`.
 Never commit `wp-config.php`, passwords, keys or database dumps containing real data.
 
 ## Source control and submission
-Keep the WordPress source files, child theme, custom plugin, documentation and export instructions in version control. SQL exports and WordPress uploads are excluded unless an approved, anonymised submission copy is explicitly required.
+Public repository: https://github.com/azidahtabisa-dotcom/apex-poultry-livestock-farm
+
+The repository includes source code, Markdown documentation, schema and export instructions. It intentionally excludes database dumps, WordPress uploads, credentials, and compiled documents that could contain private client information. Keep the signed documentation pack and any reviewed, anonymised submission database in the private submission folder.
